@@ -68,7 +68,7 @@
     "then": "luego",
     "per dealership": "por dealer",
     "$149/month": "$149/mes",
-    "Start free trial · then $149/month": "Empieza tu prueba gratis · luego $149/mes",
+    "30-day free trial · then $149/month": "Prueba gratis de 30 días · luego $149/mes",
 
     /* ---- Home: SharKeep ---- */
     "Coming soon": "Muy pronto",
