@@ -18,7 +18,6 @@
     "How we work": "Cómo trabajamos",
     "We use AI only where it helps, and every product works under its own clear rules.": "Usamos IA solo donde ayuda, y cada producto funciona con sus propias reglas claras.",
     "SharKeep and LYNKqo are pilots in development. We label every product by where it really is, so you always know what's ready today.": "SharKeep y LYNKqo son pilotos en construcción. Identificamos cada producto según su estado real, para que siempre sepas qué está listo hoy.",
-    "Protect your portfolio from First Payment Defaults through smart payment tracking. Built for high automation, GrossKeep records payment commitments, organizes pending tasks, and triggers automated email and SMS follow-ups (with WhatsApp coming soon), taking the heavy lifting off your staff.": "Protege cada vehículo vendido contra el fallo al primer pago con las financieras, con rastreo inteligente y recordatorios. Diseñado con alta automatización, GrossKeep registra cada compromiso de pago pendiente, organiza y dispara seguimientos automáticos por correo y mensaje de texto (con WhatsApp disponible muy pronto), quitándole la carga pesada a tu equipo.",
     "SharKeep is designed to automatically respond to inquiries on your dealership's social media channels under defined rules and limits; currently a pilot in development, in testing with one dealership, routing cases that require it to a person.": "SharKeep está diseñado para responder automáticamente a las consultas en las redes sociales de tu dealer según reglas y límites definidos; actualmente es un piloto en construcción, en pruebas con un dealer, y deriva a una persona los casos que lo requieran.",
     "LYNKQO is a pilot in development for calculating self-employed income from bank statements. Its design uses AI to extract information and defined rules to calculate income. GrossKeep is our current priority.": "LYNKQO es un piloto en construcción para calcular ingresos de trabajadores independientes a partir de estados de cuenta bancarios. Su diseño utiliza IA para extraer información y reglas definidas para calcular los ingresos. GrossKeep es nuestra prioridad actual.",
     "On sale now": "A la venta",
@@ -80,7 +79,6 @@
     "then": "luego",
     "per dealership": "por dealer",
     "$149/month": "$149/mes",
-    "30-day free trial · then $149/month": "Prueba gratis de 30 días · luego $149/mes",
 
     /* ---- Home: SharKeep ---- */
     "Coming soon": "Muy pronto",
