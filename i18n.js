@@ -27,6 +27,7 @@
     "Contact us": "Contáctanos",
     "Stay on top of every first payment — and don't lose communication with your customer. GrossKeep tracks each payment commitment and follows up in your dealership's name, so first payment default never catches you off guard.": "Mantente encima de cada primer pago — y no pierdas la comunicación con tu cliente. GrossKeep registra cada compromiso de pago y da seguimiento en nombre de tu dealer, para que el first payment default nunca te tome por sorpresa.",
     "Email and text follow-ups run automatically under your rules (WhatsApp coming soon), taking the heavy lifting off your staff.": "Los seguimientos por correo y por mensaje de texto salen solos, con tus reglas (WhatsApp muy pronto), y le quitan la carga pesada a tu equipo.",
+    "Our first customer: Road King Auto Sales — Hollywood, Florida.": "Nuestro primer cliente: Road King Auto Sales — Hollywood, Florida.",
     "Request your 30-day free trial": "Solicita tu prueba gratis de 30 días",
     "You control the rules and the schedule. Reminders go only to customers who gave their permission.": "Tú controlas las reglas y el calendario. Los recordatorios solo van a clientes que dieron su permiso.",
     "Once your rules are set, GrossKeep sends your reminders and alerts automatically, so your team doesn't have to send them one by one.": "Con tus reglas listas, GrossKeep envía tus recordatorios y alertas de forma automática, y tu equipo no tiene que mandarlos uno por uno.",
