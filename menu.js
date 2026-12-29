@@ -31,3 +31,12 @@
     var i = 0; menu.querySelectorAll("a").forEach(function (c) { var a = links[i++], im = a.querySelector("img[alt]"); c.textContent = (a.textContent + (im ? im.alt : "")).replace(/\s+/g, " ").trim(); });
   });
 })();
+
+/* Header fijo: fondo negro en cuanto la página baja, para que el menú se lea sobre el contenido. */
+(function () {
+  var header = document.querySelector("header");
+  if (!header) return;
+  function paint() { header.classList.toggle("nxscrolled", window.scrollY > 8); }
+  window.addEventListener("scroll", paint, { passive: true });
+  paint();
+})();

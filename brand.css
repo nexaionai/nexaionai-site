@@ -82,3 +82,14 @@ a[href="index.html"].navlink .nm{margin-left:.35em}
 /* Header siempre por encima del contenido que se mueve con el parallax (Safari/WebKit: los clics deben llegar al header) */
 header{z-index:100!important}
 header .nxnav{position:relative;z-index:101}
+
+/* Header fijo arriba al bajar la página, en celular y computadora (PU-261229-MENU-SHARKEEP-01).
+   Transparente al inicio (el hero se ve igual); fondo negro al bajar (.nxscrolled lo pone menu.js). */
+header{position:fixed!important;top:0;left:0;right:0;transition:background-color .2s}
+header.nxscrolled{background:#000;box-shadow:0 1px 0 rgba(255,255,255,.15)}
+/* Páginas legales: su header ocupa lugar en la página; sticky para no tapar el comienzo del texto */
+header:has(~main .legal){position:sticky!important;background:#000}
+/* Los enlaces a secciones paran debajo del header (alto real: 76 celular, 148 en dos filas, 92 escritorio) */
+html{scroll-padding-top:92px}
+@media (max-width:939px){html{scroll-padding-top:148px}}
+@media (max-width:760px){html{scroll-padding-top:76px}.nxmenu{max-height:calc(100vh - 110px);overflow-y:auto}}
