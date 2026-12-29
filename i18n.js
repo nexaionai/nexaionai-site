@@ -11,7 +11,7 @@
     "LYNKqo video": "Video de LYNKqo",
 
     /* ---- Perfil aprobado 14-nov-2026 (dictamen Auditor + GO fundador) ---- */
-    "NEXAIONai | GrossKeep — First Payment Default & Buyback Prevention for Auto Dealers": "NEXAIONai | Tecnología y automatización para negocios",
+    "NEXAIONai | GrossKeep — First Payment Default & Buyback Prevention for Auto Dealers": "NEXAIONai | Tecnología y automatización para evitar el First Payment Default",
     "Dealership software built on the dealership floor. Tools that help organize information, automate repetitive tasks, and follow up on payment commitments, under clear rules.": "Software para dealers, creado en el piso del dealer. Herramientas que ayudan a organizar la información, automatizar tareas repetitivas y dar seguimiento a los compromisos de pago, con reglas claras.",
     "Built on the dealership floor. Built to protect your gross.": "Creado en el piso del dealer. Creado para proteger tu gross.",
     "Your dealership works hard to earn every deal. NEXAIONai builds practical software to help you protect that work, stay ahead of payment commitments, and spend less time chasing information. Built by someone who knows the dealership business from the inside.": "Tu dealer trabaja duro por cada venta. NEXAIONai crea software práctico para ayudarte a proteger ese trabajo, mantener al día los compromisos de pago y perder menos tiempo persiguiendo información. Creado por alguien que conoce el negocio del dealer desde adentro.",
