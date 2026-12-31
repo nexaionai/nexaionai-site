@@ -26,7 +26,7 @@
     "lynkqo.com · Pilot in development": "lynkqo.com · Piloto en construcción",
     "Contact us": "Contáctanos",
     "Stay on top of every first payment — and don't lose communication with your customer. GrossKeep tracks each payment commitment and follows up in your dealership's name, so first payment default never catches you off guard.": "Mantente encima de cada primer pago — y no pierdas la comunicación con tu cliente. GrossKeep registra cada compromiso de pago y da seguimiento en nombre de tu dealer, para que el first payment default nunca te tome por sorpresa.",
-    "Email, text and WhatsApp follow-ups run automatically under your rules, taking the heavy lifting off your staff.": "Los seguimientos por correo, mensaje de texto y WhatsApp salen solos, con tus reglas, y le quitan la carga pesada a tu equipo.",
+    "Email and text follow-ups run automatically under your rules (WhatsApp ready), taking the heavy lifting off your staff.": "Los seguimientos por correo y por mensaje de texto salen solos, con tus reglas (listo para WhatsApp), y le quitan la carga pesada a tu equipo.",
     "Our first customer: Road King Auto Sales — Hollywood, Florida.": "Nuestro primer cliente: Road King Auto Sales — Hollywood, Florida.",
     "Request your 30-day free trial": "Solicita tu prueba gratis de 30 días",
     "You control the rules and the schedule. Reminders go only to customers who gave their permission.": "Tú controlas las reglas y el calendario. Los recordatorios solo van a clientes que dieron su permiso.",
